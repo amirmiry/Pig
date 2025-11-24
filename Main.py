@@ -23,3 +23,10 @@ while True:
 
 players_scores =   [0 for _  in range(players)]
 max_score = 50
+
+
+while max(players_scores) < max_score:
+    for player_idx in range(players):  #here the turn will done by person for one time!
+        print("Player",player_idx+1,"turn has just started!  \n")
+        current_score = 0
+        print("your total score is",players_scores[player_idx],"\n")

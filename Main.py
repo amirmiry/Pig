@@ -48,3 +48,11 @@ while max(players_scores) < max_score:
 
         players_scores[player_idx] += current_score
         print("your totoal score is :", current_score)
+
+max_score = max(players_scores)
+idx_winner = players_scores.index(max_score)
+print(50*"-")
+print("The player",idx_winner+1,"has won!")
+
+
+

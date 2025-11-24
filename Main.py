@@ -20,3 +20,6 @@ while True:
 
     else:
         print("Please enter a Vallid number")
+
+players_scores =   [0 for _  in range(players)]
+max_score = 50

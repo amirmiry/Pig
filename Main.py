@@ -30,3 +30,21 @@ while max(players_scores) < max_score:
         print("Player",player_idx+1,"turn has just started!  \n")
         current_score = 0
         print("your total score is",players_scores[player_idx],"\n")
+        while True:
+            answer = input("Would you like to roll the game? (y/n): ").lower()
+            if answer != "y":
+                break
+
+            value  =  roll()
+            if value == 1:
+                print("You rolled a 1 Turn done !")
+                current_score =0
+                break
+            else:
+                print(f"You rolled a {value}")
+                current_score += value
+
+            print("Your Current Score: ", current_score)
+
+        players_scores[player_idx] += current_score
+        print("your totoal score is :", current_score)

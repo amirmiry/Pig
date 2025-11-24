@@ -1,0 +1,12 @@
+import random
+
+def roll():
+    """
+    :return: random number between 1 and 4
+    """
+    main_number = 1
+    max_number  = 6
+    roll_numbers = random.randint(main_number, max_number)
+    return roll_numbers
+
+

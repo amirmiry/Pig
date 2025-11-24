@@ -9,4 +9,14 @@ def roll():
     roll_numbers = random.randint(main_number, max_number)
     return roll_numbers
 
+while True:
+    players = input("Enter the number of players: ")
+    if players.isdigit():
+        players = int(players)
+        if 4 >= players >= 2:
+            break
+        else:
+            print("The number of players must be between 2-4")
 
+    else:
+        print("Please enter a Vallid number")
